@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог товаров</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🛍️ Каталог товаров</h1>
+      <p class="subtitle">Поиск, фильтр и сортировка</p>
+    </header>
+
+    <section class="controls">
+      <input
+        type="text"
+        id="search"
+        placeholder="🔍 Поиск по названию..."
+        autocomplete="off"
+      >
+      <select id="category" aria-label="Фильтр по категории"></select>
+      <select id="sort" aria-label="Сортировка по цене">
+        <option value="">Сортировка</option>
+        <option value="asc">Цена: по возрастанию</option>
+        <option value="desc">Цена: по убыванию</option>
+      </select>
+    </section>
+
+    <section id="products" class="products-grid"></section>
+  </div>
+
+  <!-- Подключаем главный модуль -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
